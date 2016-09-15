@@ -1,0 +1,1 @@
+This is a project which helps others to find a car with their options.There are three types of pages to add data,add image and to search.In add data we can cars and add image and lastly to search the car with policies.
